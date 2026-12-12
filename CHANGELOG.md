@@ -4,7 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-12)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#4989](https://github.com/stdlib-js/stdlib/issues/4989)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +24,11 @@
 
 <details>
 
+-   [`c25b5d4`](https://github.com/stdlib-js/stdlib/commit/c25b5d46614f01762ad6253aea885c56bc0c36c9) - **refactor:** use `constants/float64/nan` in `stats/base/dists/triangular/median` [(#17295)](https://github.com/stdlib-js/stdlib/pull/17295) _(by Ippili Chinmayi)_
+-   [`09cb5fe`](https://github.com/stdlib-js/stdlib/commit/09cb5fec2e06c1720ce731b33507117986632646) - **refactor:** use `constants/float64/nan` in `stats/base/dists/triangular/mean` [(#16852)](https://github.com/stdlib-js/stdlib/pull/16852) _(by Kartik)_
+-   [`f008bf3`](https://github.com/stdlib-js/stdlib/commit/f008bf3988c36006ff71feacc7cfe4af94c149ae) - **bench:** refactor random number generation in `stats/base/dists/triangular` [(#16644)](https://github.com/stdlib-js/stdlib/pull/16644) _(by Parth Dembla, Athan Reines)_
+-   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`10bc5c8`](https://github.com/stdlib-js/stdlib/commit/10bc5c804bfd0831d3891eda029950b1f2d17453) - **test:** migrate `stats/base/dists/triangular/pdf` to ULP-based assertions [(#16279)](https://github.com/stdlib-js/stdlib/pull/16279) _(by Athan Reines)_
 -   [`c5d712e`](https://github.com/stdlib-js/stdlib/commit/c5d712e690c49a3e72c31efa3b35f28f6929483c) - **test:** migrate `stats/base/dists/triangular/logpdf` to ULP-based assertions [(#16007)](https://github.com/stdlib-js/stdlib/pull/16007) _(by Athan Reines)_
 -   [`f9e32db`](https://github.com/stdlib-js/stdlib/commit/f9e32db734a4e7398f5ac4bc6c17da9c1ea27f92) - **test:** increase tolerance to account for compiler optimizations [(#15534)](https://github.com/stdlib-js/stdlib/pull/15534) _(by Philipp Burckhardt, Athan Reines)_
@@ -53,12 +70,15 @@
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Devansh Patel
+-   Ippili Chinmayi
+-   Kartik
 -   Om-A-osc
+-   Parth Dembla
 -   Philipp Burckhardt
 -   anee3
 
